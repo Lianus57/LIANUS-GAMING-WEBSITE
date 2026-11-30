@@ -46,7 +46,7 @@ footer{padding:8px 0}
 <div class="bottom"><span class="muted">Twitch-Kanal: <strong>kng_lianus</strong></span><a class="btn" href="https://www.twitch.tv/kng_lianus" target="_blank" rel="noopener noreferrer">Kanal auf Twitch öffnen ↗</a></div>
 </div>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> LIANUS. Alle Rechte vorbehalten.</span><span class="legal"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span></div></footer>
+<footer><div class="wrap foot"><span>© <span id="year"></span> LIANUS. Alle Rechte vorbehalten.</span><span class="legal"><a href="datenschutz.html">Datenschutz</a></span></div></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('load').addEventListener('click',()=>{const host=window.location.hostname;if(!host)return;document.getElementById('frame').src='https://player.twitch.tv/?channel=kng_lianus&parent='+encodeURIComponent(host)+'&muted=true';document.getElementById('placeholder').hidden=true;document.getElementById('player').classList.add('visible')});
