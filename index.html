@@ -66,7 +66,7 @@ section{padding:92px 0}
 .socials a{border:1px solid var(--line);padding:11px 15px;border-radius:10px;color:#d9e8fb;font-size:14px;font-weight:700;transition:.2s}
 .socials a:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px)}
 .note{font-size:12px;color:#8092aa;margin-top:16px}
-footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:12px}.legal-links{display:flex;gap:14px;margin-left:auto}.legal-links a{font-size:11px;color:#8193aa;text-decoration:underline;text-underline-offset:3px}.legal-links a:hover,.legal-links a:focus-visible{color:var(--cyan)}
 .foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .reveal{animation:rise .75s both}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
@@ -132,7 +132,7 @@ footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-s
   </div>
  </section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> LIANUS. Alle Rechte vorbehalten.</span><span>Gaming • Streaming • Community</span></div></footer>
+<footer><div class="wrap foot"><span>© <span id="year"></span> LIANUS. Alle Rechte vorbehalten.</span><span>Gaming • Streaming • Community</span><nav class="legal-links" aria-label="Rechtliche Informationen"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav></div></footer>
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 const menu = document.getElementById('menu');
