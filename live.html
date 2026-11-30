@@ -37,6 +37,11 @@ main{padding:12px 0}.eyebrow{font-size:9px}h1{font-size:32px}.lead{font-size:12p
 footer{padding:8px 0}
 }
 @media(max-width:420px){nav{gap:9px;font-size:11px}.logo{font-size:21px}.bottom{align-items:flex-start;flex-direction:row}.bottom .btn{white-space:nowrap}}
+
+/* Dezenter Zurück-Pfeil im Stream-Vollbild */
+.stream-back{display:none;position:fixed;top:14px;left:14px;z-index:1000;width:38px;height:38px;border:1px solid #ffffff30;border-radius:50%;background:#07111dcc;color:#fff;font-size:23px;line-height:1;cursor:pointer;opacity:.48;backdrop-filter:blur(8px);transition:opacity .2s,background .2s}
+.stream-back:hover,.stream-back:focus-visible{opacity:1;background:#12304ddd;outline:2px solid #39d5ff;outline-offset:2px}
+body.watching .stream-back{display:grid;place-items:center}
 </style>
 </head>
 <body>
@@ -50,8 +55,13 @@ footer{padding:8px 0}
 </div>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> LIANUS. Alle Rechte vorbehalten.</span><span class="legal"><a href="datenschutz.html">Datenschutz</a></span></div></footer>
+<button class="stream-back" id="streamBack" type="button" aria-label="Zurück zur Live-Seite" title="Zurück">‹</button>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('streamBack').addEventListener('click',()=>{
+ document.body.classList.remove('watching');
+ document.getElementById('frame').src='about:blank';
+});
 document.getElementById('load').addEventListener('click',()=>{
  const host=window.location.hostname;
  if(!host)return;
