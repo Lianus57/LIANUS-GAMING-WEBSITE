@@ -10,25 +10,33 @@ a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px
 header{height:78px;border-bottom:1px solid var(--line);background:#060a12dd;backdrop-filter:blur(16px)}
 .nav{height:100%;display:flex;align-items:center;justify-content:space-between}.logo{font-size:25px;font-weight:950;letter-spacing:3px}.logo b{color:var(--cyan)}
 nav{display:flex;gap:28px;align-items:center;font-size:14px;font-weight:700;color:#c5d5e9}nav a:hover,.active{color:var(--cyan)}
-main{padding:75px 0 100px}.eyebrow{font-size:11px;letter-spacing:4px;color:var(--cyan);font-weight:900}
-h1{font-size:clamp(42px,7vw,72px);line-height:1;margin:13px 0 15px;letter-spacing:-.06em}
-.lead{color:var(--muted);max-width:600px;margin:0 0 38px}
+main{padding:42px 0 48px}.eyebrow{font-size:11px;letter-spacing:4px;color:var(--cyan);font-weight:900}
+h1{font-size:clamp(38px,6vw,64px);line-height:1;margin:10px 0 9px;letter-spacing:-.06em}
+.lead{color:var(--muted);max-width:600px;margin:0 0 24px}
 .games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.game{position:relative;min-height:470px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#0c1625;isolation:isolate;box-shadow:0 20px 55px #0005;transition:transform .25s,border-color .25s}
-.game:hover{transform:translateY(-7px);border-color:#39d5ff88}
+.game{position:relative;height:clamp(280px,52vh,440px);border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#0c1625;isolation:isolate;box-shadow:0 20px 55px #0005;transition:transform .25s,border-color .25s}
+.game:hover{transform:translateY(-5px);border-color:#39d5ff88}
 .game img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s}
 .game:hover img{transform:scale(1.055)}
 .game:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#06101a08 15%,#06101a30 42%,#050a13f2 100%)}
-.game-content{position:absolute;left:0;right:0;bottom:0;padding:30px}
+.game-content{position:absolute;left:0;right:0;bottom:0;padding:26px}
 .game small{font-size:10px;letter-spacing:3px;color:#8ce8ff;font-weight:900}
-.game h2{font-size:clamp(32px,4vw,48px);margin:8px 0 7px;letter-spacing:-.04em}
-.game p{max-width:430px;color:#d0d9e7;margin:0;line-height:1.7}
-
-.stream-link{display:inline-flex;margin-top:20px;padding:11px 15px;border:1px solid #ffffff66;border-radius:9px;font-size:13px;font-weight:800;background:#07101c66;backdrop-filter:blur(8px)}
+.game h2{font-size:clamp(28px,3.5vw,44px);margin:7px 0 5px;letter-spacing:-.04em}
+.game p{max-width:430px;color:#d0d9e7;margin:0;line-height:1.55}
+.stream-link{display:inline-flex;margin-top:14px;padding:10px 14px;border:1px solid #ffffff66;border-radius:9px;font-size:13px;font-weight:800;background:#07101c66;backdrop-filter:blur(8px)}
 .stream-link:hover{border-color:var(--cyan);color:var(--cyan)}
-footer{border-top:1px solid var(--line);padding:22px 0;color:#8294ab;font-size:12px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.legal{display:flex;gap:15px}.legal a{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:720px){.wrap{width:calc(100% - 32px)}nav{gap:15px;font-size:12px}.games{grid-template-columns:1fr}.game{min-height:390px}main{padding:55px 0 70px}}
-@media(max-width:420px){nav{gap:10px;font-size:11px}.logo{font-size:21px}.game{min-height:340px}.game-content{padding:22px}}
+footer{border-top:1px solid var(--line);padding:18px 0;color:#8294ab;font-size:12px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.legal{display:flex;gap:15px}.legal a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:720px){
+.wrap{width:calc(100% - 28px)}nav{gap:15px;font-size:12px}
+main{padding:28px 0 30px}.lead{font-size:13px;margin-bottom:16px}
+.games{gap:10px}.game{height:clamp(250px,48vh,340px);border-radius:15px}
+.game-content{padding:13px}.game small{font-size:8px;letter-spacing:1px}
+.game h2{font-size:clamp(20px,5vw,30px);margin:5px 0}
+.game p{font-size:11px;line-height:1.4}
+.stream-link{font-size:10px;padding:8px 9px;margin-top:10px}
+}
+@media(max-width:420px){nav{gap:10px;font-size:11px}.logo{font-size:21px}.games{gap:8px}.game{height:285px}.game-content{padding:10px}.game p{font-size:10px}.game small{font-size:7px}.stream-link{font-size:9px;padding:7px}}
+@media(max-height:700px) and (min-width:721px){main{padding:22px 0}.game{height:330px}.lead{margin-bottom:14px}}
 </style>
 </head>
 <body>
@@ -37,11 +45,11 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:#8294ab;font-size:1
 <div class="eyebrow">WHAT I PLAY</div><h1>Meine Spiele</h1><p class="lead">Zwei Games, jede Menge Möglichkeiten. Hier findest du die Spiele, die auf meinem Kanal im Mittelpunkt stehen.</p>
 <div class="games">
 <article class="game">
-<img src="https://cdn.tomshw.it/storage/media/2024/05/22408/migliori-seed-minecraft-copertina.jpg" alt="Weite Minecraft-Landschaft mit Bergen, Wald und Fluss" loading="lazy">
+<img src="https://cdn.tomshw.it/storage/media/2024/05/22408/migliori-seed-minecraft-copertina.jpg" alt="Weite Minecraft-Landschaft mit Bergen, Wald und Fluss">
 <div class="game-content"><small>BUILD • EXPLORE • SURVIVE</small><h2>Minecraft</h2><p>Eigene Welten erschaffen, spannende Abenteuer erleben und kreativ werden.</p><a class="stream-link" href="live.html">Im Stream entdecken ↗</a></div>
 </article>
 <article class="game">
-<img src="https://cdn2.unrealengine.com/remix-key-art-1920x1080-1920x1080-473354b0459d.jpg?resize=1&amp;w=2560" alt="Fortnite-Insel mit Figuren und blauem Sportwagen" loading="lazy">
+<img src="https://cdn2.unrealengine.com/remix-key-art-1920x1080-1920x1080-473354b0459d.jpg?resize=1&amp;w=2560" alt="Fortnite-Insel mit Figuren und blauem Sportwagen">
 <div class="game-content"><small>PLAY • COMPETE • HAVE FUN</small><h2>Fortnite</h2><p>Spannende Runden, actionreiche Matches und jede Menge Gaming-Momente.</p><a class="stream-link" href="live.html">Im Stream entdecken ↗</a></div>
 </article>
 </div>
