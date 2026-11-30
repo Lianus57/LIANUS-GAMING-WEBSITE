@@ -53,10 +53,10 @@ section{padding:92px 0}
 .player-wrap.visible{display:block}
 .twitch-frame{display:block;width:100%;height:100%;min-height:300px;border:0;background:#05070c}
 .games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.game{padding:30px;min-height:205px;position:relative;transition:transform .22s,border-color .22s}
-.game:hover{transform:translateY(-5px);border-color:#168cff77}
+.game{padding:32px;min-height:240px;position:relative;transition:transform .22s,border-color .22s,box-shadow .22s;background:linear-gradient(145deg,#12243b,#080f1c);box-shadow:inset 0 3px 0 #168cff55}
+.game:hover{transform:translateY(-7px);border-color:#39d5ff;box-shadow:0 18px 45px #087dff22}
 .game small{color:var(--cyan);letter-spacing:2px;font-size:10px;font-weight:850}
-.game h3{font-size:30px;margin:17px 0 7px;letter-spacing:-1px}
+.game h3{font-size:35px;margin:20px 0 9px;letter-spacing:-1.2px;text-shadow:0 0 24px #168cff33}
 .game p{color:var(--muted);margin:0;max-width:360px}
 .game .game-number{position:absolute;right:25px;bottom:0;font-size:88px;font-weight:950;line-height:1;color:#168cff17;pointer-events:none}
 .about-card{padding:clamp(25px,5vw,42px);display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
@@ -98,7 +98,7 @@ footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-s
   <div class="wrap reveal">
    <div class="eyebrow">WELCOME TO MY WORLD</div>
    <h1>LIANUS<span>GAMING</span></h1>
-   <p class="intro">Gaming, Livestreams und gute Vibes. Willkommen auf meiner Website – hier findest du meine Streams, meine Games und alles rund um LIANUS.</p>
+   <p class="intro">Gaming, Livestreams und gute Vibes. Willkommen auf meiner Website. Hier findest du meine Streams, meine Games und alles rund um LIANUS.</p>
    <div class="actions"><a class="btn primary" href="#live">LIVE-BEREICH ansehen <span aria-hidden="true">↗</span></a><a class="btn" href="#spiele">Meine Spiele entdecken</a></div>
   </div>
  </section>
@@ -118,8 +118,8 @@ footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-s
   <div class="wrap">
    <div class="section-top"><div><div class="eyebrow">WHAT I PLAY</div><h2>Meine Spiele</h2></div></div>
    <div class="games">
-    <article class="game"><small>GAME 01</small><h3>Minecraft</h3><p>Welten bauen, Abenteuer erleben und kreativ sein.</p><span class="game-number" aria-hidden="true">01</span></article>
-    <article class="game"><small>GAME 02</small><h3>Fortnite</h3><p>Action, Matches und gemeinsame Gaming-Momente.</p><span class="game-number" aria-hidden="true">02</span></article>
+    <article class="game"><small>GAME 01</small><h3>Minecraft</h3><p>Eigene Welten erschaffen, spannende Abenteuer erleben und kreativ werden.</p><span class="game-number" aria-hidden="true">01</span></article>
+    <article class="game"><small>GAME 02</small><h3>Fortnite</h3><p>Spannende Runden, actionreiche Matches und jede Menge Gaming-Momente.</p><span class="game-number" aria-hidden="true">02</span></article>
    </div>
   </div>
  </section>
