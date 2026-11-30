@@ -20,11 +20,8 @@ h1 span{display:block;color:transparent;-webkit-text-stroke:1.6px #62c5ff}
 .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:10px;border:1px solid var(--line);font-size:14px;font-weight:850;transition:.2s}
 .btn:hover{transform:translateY(-3px);border-color:var(--cyan)}.primary{background:linear-gradient(110deg,#0877ed,#21baff);border-color:transparent;box-shadow:0 8px 32px #087dff38}
-.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:70px;max-width:760px}
-.tile{padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:#0d1829bb}
-.tile strong{display:block;font-size:18px}.tile span{font-size:12px;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:22px 0;color:#8294ab;font-size:12px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.legal{display:flex;gap:15px}.legal a{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:650px){.wrap{width:calc(100% - 32px)}nav{gap:14px;font-size:12px}.hero{min-height:calc(100vh - 78px)}.tiles{margin-top:48px}.tile{padding:15px}.content{padding:55px 0}}
+@media(max-width:650px){.wrap{width:calc(100% - 32px)}nav{gap:14px;font-size:12px}.hero{min-height:calc(100vh - 78px)}.content{padding:55px 0}}
 @media(max-width:420px){nav{gap:10px;font-size:11px}.logo{font-size:21px}}
 </style>
 </head>
@@ -35,7 +32,6 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:#8294ab;font-size:1
 <h1>LIANUS<span>GAMING</span></h1>
 <p class="intro">Gaming, Livestreams und gute Vibes. Willkommen auf meiner Website. Hier findest du meine Games und alles rund um LIANUS.</p>
 <div class="actions"><a class="btn primary" href="spiele.html">MEINE SPIELE ENTDECKEN ↗</a><a class="btn" href="live.html">ZUM LIVE-BEREICH</a></div>
-<div class="tiles"><a class="tile" href="spiele.html"><strong>Meine Spiele</strong><span>Minecraft & Fortnite</span></a><a class="tile" href="live.html"><strong>LIANUS LIVE</strong><span>Schau auf Twitch vorbei</span></a></div>
 </div></section></main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> LIANUS. Alle Rechte vorbehalten.</span><span class="legal"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span></div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
