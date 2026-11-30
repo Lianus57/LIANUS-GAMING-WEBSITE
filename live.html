@@ -39,9 +39,9 @@ footer{padding:8px 0}
 @media(max-width:420px){nav{gap:9px;font-size:11px}.logo{font-size:21px}.bottom{align-items:flex-start;flex-direction:row}.bottom .btn{white-space:nowrap}}
 
 /* Dezenter Zurück-Pfeil im Stream-Vollbild */
-.stream-back{display:none;position:fixed;top:14px;left:14px;z-index:1000;width:38px;height:38px;border:1px solid #ffffff30;border-radius:50%;background:#07111dcc;color:#fff;font-size:23px;line-height:1;cursor:pointer;opacity:.48;backdrop-filter:blur(8px);transition:opacity .2s,background .2s}
+.stream-back{display:none;position:fixed;top:12px;left:12px;z-index:2147483647;min-width:44px;height:44px;padding:0 13px;border:1px solid #39d5ff88;border-radius:999px;background:#07111df2;color:#fff;font-size:15px;font-weight:800;line-height:1;cursor:pointer;opacity:.9;backdrop-filter:blur(10px);box-shadow:0 3px 18px #0009;align-items:center;justify-content:center;gap:6px;pointer-events:auto}
 .stream-back:hover,.stream-back:focus-visible{opacity:1;background:#12304ddd;outline:2px solid #39d5ff;outline-offset:2px}
-body.watching .stream-back{display:grid;place-items:center}
+body.watching .stream-back{display:flex}
 </style>
 </head>
 <body>
@@ -55,13 +55,19 @@ body.watching .stream-back{display:grid;place-items:center}
 </div>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> LIANUS. Alle Rechte vorbehalten.</span><span class="legal"><a href="datenschutz.html">Datenschutz</a></span></div></footer>
-<button class="stream-back" id="streamBack" type="button" aria-label="Zurück zur Live-Seite" title="Zurück">‹</button>
+<button class="stream-back" id="streamBack" type="button" aria-label="Zurück zur Live-Seite" title="Zurück">← Zurück</button>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('streamBack').addEventListener('click',()=>{
+function leaveStream(){
  document.body.classList.remove('watching');
  document.getElementById('frame').src='about:blank';
-});
+}
+document.getElementById('streamBack').addEventListener('click',leaveStream);
+document.addEventListener('keydown',(event)=>{if(event.key==='Escape')leaveStream();});
+/* iPad/Safari fallback: Zurück-Schaltfläche bleibt über dem Player erreichbar. */
+document.getElementById('streamBack').addEventListener('touchend',(event)=>{event.preventDefault();leaveStream();},{passive:false});
+/*
+*/
 document.getElementById('load').addEventListener('click',()=>{
  const host=window.location.hostname;
  if(!host)return;
