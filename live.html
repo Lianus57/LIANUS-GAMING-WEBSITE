@@ -47,6 +47,44 @@ footer{padding:8px 0}
 .stream-back{display:none;position:fixed;top:12px;left:12px;z-index:2147483647;min-width:44px;height:44px;padding:0 13px;border:1px solid #39d5ff88;border-radius:999px;background:#07111df2;color:#fff;font-size:15px;font-weight:800;line-height:1;cursor:pointer;opacity:.9;backdrop-filter:blur(10px);box-shadow:0 3px 18px #0009;align-items:center;justify-content:center;gap:6px;pointer-events:auto}
 .stream-back:hover,.stream-back:focus-visible{opacity:1;background:#12304ddd;outline:2px solid #39d5ff;outline-offset:2px}
 body.watching .stream-back{display:flex}
+
+/* Mobile-Optimierung: bessere Bedienung auf Smartphones und Tablets */
+html{ -webkit-text-size-adjust:100%; }
+img,iframe{max-width:100%;}
+@media(max-width:760px){
+  body{overflow-x:hidden;}
+  header{height:auto!important;min-height:0!important;}
+  .wrap{width:calc(100% - 28px)!important;}
+  .nav{height:auto!important;min-height:0!important;padding:12px 0!important;display:flex;flex-direction:column;align-items:flex-start!important;justify-content:center;gap:10px!important;}
+  nav{width:100%;display:flex;flex-wrap:wrap;justify-content:flex-start!important;gap:7px 15px!important;font-size:12px!important;line-height:1.4;}
+  nav a{display:inline-flex;align-items:center;min-height:32px;padding:4px 0;}
+  main{max-width:100%;}
+  button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+  .panel{max-width:100%;}
+}
+@media(max-width:520px){
+  .wrap{width:calc(100% - 24px)!important;}
+  .logo{font-size:22px!important;}
+  nav{gap:5px 12px!important;font-size:11px!important;}
+  h1{overflow-wrap:anywhere;}
+  .actions{gap:10px;}
+  .btn{min-height:44px;}
+  .games{grid-template-columns:1fr!important;}
+  .game{height:300px!important;}
+  .game-content{padding:16px!important;}
+  .game h2{font-size:29px!important;}
+  .game p{font-size:13px!important;}
+  .stream-link{font-size:11px!important;min-height:40px;}
+  .panel{padding:24px 19px!important;border-radius:16px!important;}
+  main{padding-top:24px!important;padding-bottom:28px!important;}
+  footer{padding:14px 0!important;}
+  .foot{align-items:flex-start;}
+}
+@media(max-width:360px){
+  nav{gap:4px 9px!important;font-size:10px!important;}
+  .game{height:270px!important;}
+  .btn{padding:11px 13px!important;font-size:11px!important;}
+}
 </style>
 </head>
 <body>
