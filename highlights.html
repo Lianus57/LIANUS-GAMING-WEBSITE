@@ -55,6 +55,58 @@ img,iframe{max-width:100%;}
   .game{height:270px!important;}
   .btn{padding:11px 13px!important;font-size:11px!important;}
 }
+
+/* Mobile-Optimierung */
+@media (max-width: 760px) {
+  html { -webkit-text-size-adjust: 100%; }
+  body { overflow-x: hidden; }
+  header { height: auto !important; min-height: 0; }
+  .wrap { width: min(100% - 28px, 100%); }
+  .nav {
+    height: auto !important;
+    min-height: 0;
+    padding: 13px 0 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 9px;
+  }
+  nav {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 5px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  nav a { display: inline-flex; align-items: center; min-height: 30px; white-space: nowrap; }
+  .logo { font-size: 23px; }
+  main { max-width: 100%; }
+  .btn, .stream-link { min-height: 42px; }
+  img, iframe { max-width: 100%; }
+}
+@media (max-width: 560px) {
+  .wrap { width: calc(100% - 28px); }
+  .content { padding: 44px 0; }
+  h1 { overflow-wrap: anywhere; }
+  .actions { gap: 10px; }
+  .actions .btn { flex: 1 1 100%; text-align: center; }
+  .games { grid-template-columns: 1fr !important; gap: 14px; }
+  .game { height: 270px !important; min-height: 250px; }
+  .game-content { padding: 16px; }
+  .game h2 { font-size: 29px; }
+  .game p { font-size: 13px; }
+  .panel { padding: 24px 20px; }
+  main { padding-top: 24px; padding-bottom: 28px; }
+}
+@media (max-width: 380px) {
+  nav { gap: 4px 11px; font-size: 11px; }
+  .logo { font-size: 21px; }
+  .game { height: 250px !important; }
+}
+
 </style></head><body><header><div class="wrap nav"><a class="logo" href="index.html">LIANUS<b>.</b></a><nav aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="spiele.html">Spiele</a><a href="live.html">Live</a><a href="highlights.html">Highlights</a><a href="news.html">News</a><a href="community.html">Community</a><a href="ueber-mich.html">Über mich</a></nav></div></header>
 <main class="wrap"><section class="panel"><div class="eyebrow">BEST MOMENTS</div><h1>Highlights</h1><p class="lead">Die besten Gaming-Momente von LIANUS – besondere Plays, lustige Situationen und Erinnerungen aus den Streams.</p><p class="detail">Clips und Highlights werden hier nach und nach ergänzt.</p><div class="actions"><a class="btn" href="https://www.twitch.tv/kng_lianus/clips?filter=clips&range=all" target="_blank" rel="noopener noreferrer">Auf Twitch vorbeischauen ↗</a></div></section></main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> LIANUS. Alle Rechte vorbehalten.</span><a href="datenschutz.html">Datenschutz</a></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
