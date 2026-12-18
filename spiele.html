@@ -37,6 +37,44 @@ main{padding:28px 0 30px}.lead{font-size:13px;margin-bottom:16px}
 }
 @media(max-width:420px){nav{gap:10px;font-size:11px}.logo{font-size:21px}.games{gap:8px}.game{height:285px}.game-content{padding:10px}.game p{font-size:10px}.game small{font-size:7px}.stream-link{font-size:9px;padding:7px}}
 @media(max-height:700px) and (min-width:721px){main{padding:22px 0}.game{height:330px}.lead{margin-bottom:14px}}
+
+/* Mobile-Optimierung: bessere Bedienung auf Smartphones und Tablets */
+html{ -webkit-text-size-adjust:100%; }
+img,iframe{max-width:100%;}
+@media(max-width:760px){
+  body{overflow-x:hidden;}
+  header{height:auto!important;min-height:0!important;}
+  .wrap{width:calc(100% - 28px)!important;}
+  .nav{height:auto!important;min-height:0!important;padding:12px 0!important;display:flex;flex-direction:column;align-items:flex-start!important;justify-content:center;gap:10px!important;}
+  nav{width:100%;display:flex;flex-wrap:wrap;justify-content:flex-start!important;gap:7px 15px!important;font-size:12px!important;line-height:1.4;}
+  nav a{display:inline-flex;align-items:center;min-height:32px;padding:4px 0;}
+  main{max-width:100%;}
+  button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+  .panel{max-width:100%;}
+}
+@media(max-width:520px){
+  .wrap{width:calc(100% - 24px)!important;}
+  .logo{font-size:22px!important;}
+  nav{gap:5px 12px!important;font-size:11px!important;}
+  h1{overflow-wrap:anywhere;}
+  .actions{gap:10px;}
+  .btn{min-height:44px;}
+  .games{grid-template-columns:1fr!important;}
+  .game{height:300px!important;}
+  .game-content{padding:16px!important;}
+  .game h2{font-size:29px!important;}
+  .game p{font-size:13px!important;}
+  .stream-link{font-size:11px!important;min-height:40px;}
+  .panel{padding:24px 19px!important;border-radius:16px!important;}
+  main{padding-top:24px!important;padding-bottom:28px!important;}
+  footer{padding:14px 0!important;}
+  .foot{align-items:flex-start;}
+}
+@media(max-width:360px){
+  nav{gap:4px 9px!important;font-size:10px!important;}
+  .game{height:270px!important;}
+  .btn{padding:11px 13px!important;font-size:11px!important;}
+}
 </style>
 </head>
 <body>
